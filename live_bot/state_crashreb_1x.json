@@ -15,7 +15,7 @@
       "entry": 1611.11,
       "stop": 0.0,
       "peak": 1614.08,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
       "trough": 1480.0
     },
@@ -25,9 +25,9 @@
       "entry": 68.14,
       "stop": 0.0,
       "peak": 68.35,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
-      "trough": 62.35
+      "trough": 62.06
     },
     "BNBUSDT": {
       "cash": 24.23854872379235,
@@ -35,9 +35,9 @@
       "entry": 525.5,
       "stop": 0.0,
       "peak": 526.39,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
-      "trough": 500.01
+      "trough": 480.45
     },
     "XRPUSDT": {
       "cash": 23.13690360020496,
@@ -45,9 +45,9 @@
       "entry": 0.8901,
       "stop": 0.0,
       "peak": 0.8946,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
-      "trough": 0.8232
+      "trough": 0.7737
     },
     "ADAUSDT": {
       "cash": 24.37982361262806,
@@ -55,7 +55,7 @@
       "entry": 0.1427,
       "stop": 0.0,
       "peak": 0.1436,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
       "trough": 0.1323
     },
@@ -65,7 +65,7 @@
       "entry": 6.312,
       "stop": 0.0,
       "peak": 6.324,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
       "trough": 5.802
     },
@@ -75,7 +75,7 @@
       "entry": 8.763,
       "stop": 0.0,
       "peak": 8.779,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
       "trough": 8.152
     },
@@ -85,9 +85,9 @@
       "entry": 40.66,
       "stop": 0.0,
       "peak": 40.78,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
-      "trough": 38.31
+      "trough": 37.83
     },
     "DOGEUSDT": {
       "cash": 24.32301557544946,
@@ -95,7 +95,7 @@
       "entry": 0.0567,
       "stop": 0.0,
       "peak": 0.05686,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
       "trough": 0.0526
     },
@@ -105,7 +105,7 @@
       "entry": 0.3822,
       "stop": 0.0,
       "peak": 0.3847,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
       "trough": 0.3806
     },
@@ -115,9 +115,9 @@
       "entry": 0.659,
       "stop": 0.0,
       "peak": 0.662,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
-      "trough": 0.583
+      "trough": 0.563
     },
     "ATOMUSDT": {
       "cash": 23.5641399547697,
@@ -125,9 +125,9 @@
       "entry": 1.143,
       "stop": 0.0,
       "peak": 1.148,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
-      "trough": 1.051
+      "trough": 1.038
     },
     "NEARUSDT": {
       "cash": 24.37969302007548,
@@ -135,7 +135,7 @@
       "entry": 3.516,
       "stop": 0.0,
       "peak": 3.529,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
       "trough": 3.01
     },
@@ -145,9 +145,9 @@
       "entry": 0.5013,
       "stop": 0.0,
       "peak": 0.5078,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
-      "trough": 0.4558
+      "trough": 0.4427
     },
     "UNIUSDT": {
       "cash": 24.369628535812012,
@@ -155,9 +155,9 @@
       "entry": 4.65,
       "stop": 0.0,
       "peak": 4.672,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
-      "trough": 4.214
+      "trough": 4.033
     },
     "ETCUSDT": {
       "cash": 24.152830297407604,
@@ -165,9 +165,9 @@
       "entry": 5.41,
       "stop": 0.0,
       "peak": 5.42,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
-      "trough": 5.02
+      "trough": 4.93
     },
     "XLMUSDT": {
       "cash": 24.307461974596777,
@@ -175,9 +175,9 @@
       "entry": 0.1192,
       "stop": 0.0,
       "peak": 0.1193,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
-      "trough": 0.1105
+      "trough": 0.1095
     },
     "ALGOUSDT": {
       "cash": 24.19448050587556,
@@ -185,9 +185,9 @@
       "entry": 0.106,
       "stop": 0.0,
       "peak": 0.1109,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
-      "trough": 0.0944
+      "trough": 0.0916
     },
     "ICPUSDT": {
       "cash": 23.941153335755814,
@@ -195,11 +195,11 @@
       "entry": 1.931,
       "stop": 0.0,
       "peak": 1.937,
-      "held": 2,
+      "held": 3,
       "size": 1.0,
-      "trough": 1.755
+      "trough": 1.682
     }
   },
-  "last_run": "2026-12-04T10:12:16.782436+00:00",
-  "equity": 9532.32
+  "last_run": "2026-12-04T20:41:03.676491+00:00",
+  "equity": 9203.2
 }
