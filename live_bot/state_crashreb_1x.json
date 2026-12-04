@@ -15,7 +15,7 @@
       "entry": 1611.11,
       "stop": 0.0,
       "peak": 1614.08,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 1480.0
     },
@@ -25,7 +25,7 @@
       "entry": 68.14,
       "stop": 0.0,
       "peak": 68.35,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 62.35
     },
@@ -35,7 +35,7 @@
       "entry": 525.5,
       "stop": 0.0,
       "peak": 526.39,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 500.01
     },
@@ -45,9 +45,9 @@
       "entry": 0.8901,
       "stop": 0.0,
       "peak": 0.8946,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
-      "trough": 0.8511
+      "trough": 0.8232
     },
     "ADAUSDT": {
       "cash": 24.37982361262806,
@@ -55,7 +55,7 @@
       "entry": 0.1427,
       "stop": 0.0,
       "peak": 0.1436,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 0.1323
     },
@@ -65,7 +65,7 @@
       "entry": 6.312,
       "stop": 0.0,
       "peak": 6.324,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 5.802
     },
@@ -75,7 +75,7 @@
       "entry": 8.763,
       "stop": 0.0,
       "peak": 8.779,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 8.152
     },
@@ -85,7 +85,7 @@
       "entry": 40.66,
       "stop": 0.0,
       "peak": 40.78,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 38.31
     },
@@ -95,7 +95,7 @@
       "entry": 0.0567,
       "stop": 0.0,
       "peak": 0.05686,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 0.0526
     },
@@ -105,7 +105,7 @@
       "entry": 0.3822,
       "stop": 0.0,
       "peak": 0.3847,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 0.3806
     },
@@ -115,7 +115,7 @@
       "entry": 0.659,
       "stop": 0.0,
       "peak": 0.662,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 0.583
     },
@@ -125,7 +125,7 @@
       "entry": 1.143,
       "stop": 0.0,
       "peak": 1.148,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 1.051
     },
@@ -135,7 +135,7 @@
       "entry": 3.516,
       "stop": 0.0,
       "peak": 3.529,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 3.01
     },
@@ -145,7 +145,7 @@
       "entry": 0.5013,
       "stop": 0.0,
       "peak": 0.5078,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 0.4558
     },
@@ -155,9 +155,9 @@
       "entry": 4.65,
       "stop": 0.0,
       "peak": 4.672,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
-      "trough": 4.228
+      "trough": 4.214
     },
     "ETCUSDT": {
       "cash": 24.152830297407604,
@@ -165,7 +165,7 @@
       "entry": 5.41,
       "stop": 0.0,
       "peak": 5.42,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 5.02
     },
@@ -175,7 +175,7 @@
       "entry": 0.1192,
       "stop": 0.0,
       "peak": 0.1193,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 0.1105
     },
@@ -185,9 +185,9 @@
       "entry": 0.106,
       "stop": 0.0,
       "peak": 0.1109,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
-      "trough": 0.0976
+      "trough": 0.0944
     },
     "ICPUSDT": {
       "cash": 23.941153335755814,
@@ -195,11 +195,11 @@
       "entry": 1.931,
       "stop": 0.0,
       "peak": 1.937,
-      "held": 1,
+      "held": 2,
       "size": 1.0,
       "trough": 1.755
     }
   },
-  "last_run": "2026-12-03T18:00:38.343671+00:00",
-  "equity": 9926.77
+  "last_run": "2026-12-04T10:12:16.782436+00:00",
+  "equity": 9532.32
 }
